@@ -12,3 +12,6 @@
 ## Circuit Project
 ### I completed, documented, and reflected on a created project of my choice from the Circuit Playground Express’s sample projects. The task was to tweak the code to include at least three substantial changes in my code. I was required to purchase a circuit with a battery pack, along with purchasing some supplies in order to create a craft that coincides with the circuit.
 ### Link: https://makecode.adafruit.com/#editor
+## Machine Embroidery
+### The purpose of this project was to be potentially rendered into a machine embroidered artifact. I created a unique 2-D companion character using vector graphics in Inkscape. I designed the character using shapes, paths, colors, and simple details that reflect its personality, purpose, and story.
+### [Image of Inksketch]
