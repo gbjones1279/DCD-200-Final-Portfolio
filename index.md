@@ -15,4 +15,5 @@
 ## Machine Embroidery
 ### The purpose of this project was to be potentially rendered into a machine embroidered artifact. I created a unique 2-D companion character using vector graphics in Inkscape. I designed the character using shapes, paths, colors, and simple details that reflect its personality, purpose, and story.
 <img width="744" height="1052" alt="Inkscape_Inksketch_1" src="https://github.com/user-attachments/assets/6991ba33-0c6b-495d-980f-e46f9071a3bd" />
-### Link: https://youtu.be/EbCSgeZO9uo
+
+Link: https://youtu.be/EbCSgeZO9uo
