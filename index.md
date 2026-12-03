@@ -3,19 +3,24 @@
 ## Reflections on Markdown
 ### For this project, I was tasked to write a reflection to some discussion questions based on the reading and discussion of Markdown. I wrote the reflection using the Markdown language and posted it to GitHub.
 ### Link: https://gbjones1279.github.io/Markdown-Practice/
+### [Reflection:]
 ## Soundscapes
 ### The purpose of this project was to show how sounds can tell stories. Using a soundscape recorder, I recorded ambient and feature sounds from a few sites, and presented them as a narrative. I did this using Adobe Audition. 
 ### Link: https://on.soundcloud.com/xpUXUjLpjvHE7DuxSp
 ### During this unit, we listened to a podcast episode called *Ways of Hearing* hosted by musician Damon Krukowski. He talks about the nature of listening in our digital world. While listening, I learned about the various ways in which discoverability has been innovated upon by music streaming apps, as well as how algorithms have reshaped circulation in different kinds of media.
+### [Reflection:]
 ## Short Digital Video
 ### In this project, I created a short digital video. The purpose was to interpret a theme of change visually to show any significant or meaningful change taking place around me. Steps include a storyboard or script, a shooting process, and simultaneously bringing the footage to edit on Adobe Premiere Pro.
 ### Link: https://youtu.be/TdCfIN1q2uI
 ### During this unit, we read an article called *Video: From Technology to Medium* by Yvonne Spielmann. We talked about seeing through lines and differences in how video gets absorbed into digital media and the internet. The article helped me to learn more about the potential of video history and how a medium comes about.
+### [Reflection:]
 ## Circuit Project
 ### I completed, documented, and reflected on a created project of my choice from the Circuit Playground Express’s sample projects. The task was to tweak the code to include at least three substantial changes in my code. I was required to purchase a circuit with a battery pack, along with purchasing some supplies in order to create a craft that coincides with the circuit.
 ### Link: https://makecode.adafruit.com/#editor
+### [Reflection:]
 ## Machine Embroidery
 ### The purpose of this project was to be potentially rendered into a machine embroidered artifact. I created a unique 2-D companion character using vector graphics in Inkscape. I designed the character using shapes, paths, colors, and simple details that reflect its personality, purpose, and story.
 <img width="744" height="1052" alt="Inkscape_Inksketch_1" src="https://github.com/user-attachments/assets/6991ba33-0c6b-495d-980f-e46f9071a3bd" />
 
 Link: https://youtu.be/EbCSgeZO9uo
+### [Reflection:]
