@@ -2,7 +2,7 @@
 # Final Portfolio
 ### These are all of the projects that I have completed this semester for Digital Culture & Design 200. Throughout the course, we used a variety of digital programs, such as soundscape recorders, circuits, 2-D design applications, and more. The purpose was to show the usage and impact of digital media on society.
 ## Reflections on Markdown
-### For this project, I was tasked to write a reflection to some discussion questions based on the reading and discussion of Markdown. I wrote the reflection using the Markdown language and posted it to GitHub.
+### Markdown was the first project we did for DCD 200. For this project, I was tasked to write a reflection to some discussion questions based on the reading and discussion of Markdown. I wrote the reflection using the Markdown language and posted it to GitHub.
 ### Link: https://gbjones1279.github.io/Markdown-Practice/
 ### [Reflection:]
 ## Soundscapes
