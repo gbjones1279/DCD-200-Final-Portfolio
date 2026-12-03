@@ -12,6 +12,8 @@
 ### [Reflection:]
 ## Short Digital Video
 ### In this project, I created a short digital video. The purpose was to interpret a theme of change visually to show any significant or meaningful change taking place around me. Steps include a storyboard or script, a shooting process, and simultaneously bringing the footage to edit on Adobe Premiere Pro.
+<img width="1727" height="971" alt="Screenshot 2026-12-03 at 10 17 47 AM" src="https://github.com/user-attachments/assets/ff31bdc0-d39a-4277-8614-b63399093051" />
+
 ### Link: https://youtu.be/TdCfIN1q2uI
 ### During this unit, we read an article called *Video: From Technology to Medium* by Yvonne Spielmann. We talked about seeing through lines and differences in how video gets absorbed into digital media and the internet. The article helped me to learn more about the potential of video history and how a medium comes about.
 ### [Reflection:]
