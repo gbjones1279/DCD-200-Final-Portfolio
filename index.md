@@ -5,10 +5,10 @@
 ### Link: file:///Users/gavinbridgersjones/Downloads/Gavin%20Jones%20-%20Reflections%20on%20Markdown.html
 ## Soundscapes
 ### The purpose of this project was to show how sounds can tell stories. Using a soundscape recorder, I recorded ambient and feature sounds from a few sites, and presented them as a narrative. I did this using Adobe Audition.
-### [Link to Soundboard with sound]
+### Link: https://on.soundcloud.com/xpUXUjLpjvHE7DuxSp
 ## Short Digital Video
 ### In this project, I created a short digital video. The purpose was to interpret a theme of change visually to show any significant or meaningful change taking place around me. Steps include a storyboard or script, a shooting process, and simultaneously bringing the footage to edit on Adobe Premiere Pro. 
-### [Link to Youtube post with video]
+### Link: https://youtu.be/TdCfIN1q2uI
 ## Circuit Project
 ### I completed, documented, and reflected on a created project of my choice from the Circuit Playground Express’s sample projects. The task was to tweak the code to include at least three substantial changes in my code. I was required to purchase a circuit with a battery pack, along with purchasing some supplies in order to create a craft that coincides with the circuit.
 ### Link: https://makecode.adafruit.com/#editor
