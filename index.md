@@ -1,3 +1,4 @@
+
 # Final Portfolio
 ### These are all of the projects that I have completed this semester for Digital Culture & Design 200. Throughout the course, we used a variety of digital programs, such as soundscape recorders, circuits, 2-D design applications, and more. The purpose was to show the usage and impact of digital media on society.
 ## Reflections on Markdown
@@ -16,6 +17,8 @@
 ### [Reflection:]
 ## Circuit Project
 ### I completed, documented, and reflected on a created project of my choice from the Circuit Playground Express’s sample projects. The task was to tweak the code to include at least three substantial changes in my code. I was required to purchase a circuit with a battery pack, along with purchasing some supplies in order to create a craft that coincides with the circuit.
+<img width="968" height="919" alt="Screenshot 2026-11-29 at 8 29 40 PM" src="https://github.com/user-attachments/assets/da74ec90-5f16-4ee7-8d4b-ea00d5531141" />
+
 ### Link: https://makecode.adafruit.com/#editor
 ### [Reflection:]
 ## Machine Embroidery
