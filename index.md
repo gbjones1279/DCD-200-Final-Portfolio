@@ -3,7 +3,7 @@
 ## Reflections on Markdown
 ### Markdown was the first project we did for DCD 200. For this project, I was tasked to write a reflection to some discussion questions based on the reading and discussion of Markdown. I wrote the reflection using the Markdown language and posted it to GitHub.
 ### Link: https://gbjones1279.github.io/Markdown-Practice/
-### Reflection: Markdown was an interesting first project. It was challenging learning how to navigate and use the website in order to create my own page. 
+### Reflection: Markdown was an interesting first project. It was challenging learning how to navigate and use the website in order to create my own page. I enjoyed being able to talk about 
 ## Soundscapes
 ### The purpose of this project was to show how sounds can tell stories. Using a soundscape recorder, I recorded ambient and feature sounds from a few sites, and presented them as a narrative. I did this using Adobe Audition. 
 ### Link: https://on.soundcloud.com/xpUXUjLpjvHE7DuxSp
