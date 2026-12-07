@@ -3,12 +3,12 @@
 ## Reflections on Markdown
 ### Markdown was the first project we did for DCD 200. For this project, I was tasked to write a reflection to some discussion questions based on the reading and discussion of Markdown. I wrote the reflection using the Markdown language and posted it to GitHub.
 ### Link: https://gbjones1279.github.io/Markdown-Practice/
-### Reflection: Markdown was an interesting first project. It was challenging learning how to navigate and use the website in order to create my own page. I enjoyed being able to talk about 
+### Reflection: Markdown was an interesting first project. It was challenging learning how to navigate and use the website in order to create my own page. I enjoyed being able to talk about the history of Markdown and explain how it demonstrates how simplicity and adaptability can allow it to grow far beyond its original purpose.
 ## Soundscapes
 ### The purpose of this project was to show how sounds can tell stories. Using a soundscape recorder, I recorded ambient and feature sounds from a few sites, and presented them as a narrative. I did this using Adobe Audition. 
 ### Link: https://on.soundcloud.com/xpUXUjLpjvHE7DuxSp
 ### During this unit, we listened to a podcast episode called *Ways of Hearing* hosted by musician Damon Krukowski. He talks about the nature of listening in our digital world. While listening, I learned about the various ways in which discoverability has been innovated upon by music streaming apps, as well as how algorithms have reshaped circulation in different kinds of media.
-### [Reflection:]
+### Reflection: Creating a soundscape was a fun process. I enjoyed learning about how soundscape recorders work, as well as learning how to use Adobe Audition. It was exciting to go around campus and finding sounds to use for my soundscape.
 ## Short Digital Video
 ### In this project, I created a short digital video. The purpose was to interpret a theme of change visually to show any significant or meaningful change taking place around me. Steps include a storyboard or script, a shooting process, and simultaneously bringing the footage to edit on Adobe Premiere Pro.
 <img width="1727" height="971" alt="Screenshot 2026-12-03 at 10 17 47 AM" src="https://github.com/user-attachments/assets/ff31bdc0-d39a-4277-8614-b63399093051" />
