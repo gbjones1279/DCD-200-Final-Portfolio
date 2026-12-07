@@ -27,4 +27,4 @@
 <img width="744" height="1052" alt="Inkscape_Inksketch_1" src="https://github.com/user-attachments/assets/6991ba33-0c6b-495d-980f-e46f9071a3bd" />
 
 Link: https://youtu.be/EbCSgeZO9uo
-### [Reflection:]
+### Reflection: This Machine Embroidery Project had its ups and downs. For starters, I enjoyed the final product that was created. However, there were some difficulties in using Inkscape, and the final rendering had its problems that I did not expect.
