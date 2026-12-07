@@ -15,7 +15,7 @@
 
 ### Link: https://youtu.be/TdCfIN1q2uI
 ### During this unit, we read an article called *Video: From Technology to Medium* by Yvonne Spielmann. We talked about seeing through lines and differences in how video gets absorbed into digital media and the internet. The article helped me to learn more about the potential of video history and how a medium comes about.
-### [Reflection:]
+### Reflection: I loved creating this short digital video. There was a fun process when it came to thinking about what sort of ideas I had for the video. In my video, I played a game of pool with my roommate. Learning to use Adobe Premiere Pro was crucial to me because I use it all the time now.
 ## Circuit Project
 ### I completed, documented, and reflected on a created project of my choice from the Circuit Playground Express’s sample projects. The task was to tweak the code to include at least three substantial changes in my code. I was required to purchase a circuit with a battery pack, along with purchasing some supplies in order to create a craft that coincides with the circuit.
 <img width="968" height="919" alt="Screenshot 2026-11-29 at 8 29 40 PM" src="https://github.com/user-attachments/assets/da74ec90-5f16-4ee7-8d4b-ea00d5531141" />
