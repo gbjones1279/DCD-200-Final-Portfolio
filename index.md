@@ -21,7 +21,7 @@
 <img width="968" height="919" alt="Screenshot 2026-11-29 at 8 29 40 PM" src="https://github.com/user-attachments/assets/da74ec90-5f16-4ee7-8d4b-ea00d5531141" />
 
 ### Link: https://makecode.adafruit.com/#editor
-### [Reflection:]
+### Reflection: The Circuit Project was the most difficult for me. This is due to the fact that I had issues with materials arriving on time. Also, it was difficult for me to figure out what to do for my project as well as adding three substantial changes to the code.
 ## Machine Embroidery
 ### The purpose of this project was to be potentially rendered into a machine embroidered artifact. I created a unique 2-D companion character using vector graphics in Inkscape. I designed the character using shapes, paths, colors, and simple details that reflect its personality, purpose, and story.
 <img width="744" height="1052" alt="Inkscape_Inksketch_1" src="https://github.com/user-attachments/assets/6991ba33-0c6b-495d-980f-e46f9071a3bd" />
